@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- css -->
+  <link rel="stylesheet" href="style.css">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+  <!-- nav -->
+
+
+<nav class="navbar navbar-expand-lg bg-danger shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="index.html">
+      LOGO
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <div class="navbar-nav ms-auto text-center">
+        <a class="nav-link " href="index.html">Home</a>
+        <a class="nav-link" href="pro.html">Product</a>
+        <a class="nav-link" href="cont.html">Contact</a>
+        <a class="nav-link active" href="about.html">About Us</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<section class="about text-center">
+  <div class="container">
+    <h1>About Us</h1>
+    <p class="lead">
+      Welcome to MyStore. We provide quality products at affordable prices
+      with the best shopping experience.
+    </p>
+
+    <div class="row mt-4">
+      <div class="col-md-4">
+        <div class="box">
+          <h4>Quality</h4>
+          <p>We offer reliable and premium products.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="box">
+          <h4>Our Mission</h4>
+          <p>Making online shopping simple and easy.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="box">
+          <h4>Customer Care</h4>
+          <p>Your satisfaction is our priority first.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the first item’s accordion body.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item’s accordion body. Let’s imagine this being filled with some actual content.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item’s accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- foot -->
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="mb-2">
+<i class="fa-brands fa-square-facebook"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+    </div>
+    <p class="mb-0">&copy; 2026 Your Website. All Rights Reserved.</p>
+  </footer>
+
+<style>
+  body{
+    font-family: Arial, sans-serif;
+}
+
+.about{
+    background: #f8f9fa;
+    padding: 60px 20px;
+}
+
+.about h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #222;
+}
+
+.about p{
+    color: #666;
+    line-height: 1.6;
+}
+
+.about .box{
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+.about .box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+</style>
+
+  <!-- js -->
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

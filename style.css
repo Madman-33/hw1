@@ -1,0 +1,28 @@
+
+
+  .navbar .nav-link {
+    transition: 0.3s;
+  }
+
+  .navbar .nav-link:hover {
+    color: #0d6efd;
+    transform: translateY(-2px);
+  }
+
+  .navbar-brand:hover {
+    color: #0d6efd;
+  }
+
+
+
+.hero{
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+                url("img/pexels-karola-g-4862956.jpg") center center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
